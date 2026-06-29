@@ -5,9 +5,7 @@ body {
 font-family:ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;  background-color: #ffffff;
 }
 
-/* * {
-  outline: 1px solid red;
-} */
+
 
 header {
   background: transparent;
@@ -42,7 +40,6 @@ header {
   height: 22px;
   display: none;
   flex-direction: column;
-  /* justify-content: space-between; */
   background: none;
   border: none;
   cursor: pointer;
@@ -141,7 +138,6 @@ header .cta-btn h4 {
 
 .hero .hero-content h1 {
   font-size: 3.5rem;
-  /* line-height: 1.2; */
   margin-bottom: 20px;
   font-weight: 700;
 }
@@ -201,7 +197,6 @@ header .cta-btn h4 {
 .tech-container {
   max-width: 1200px;
   width: 100%;
-  /* padding: 0 24px; */
   margin: 0 auto;
 }
 
@@ -258,7 +253,6 @@ header .cta-btn h4 {
 
 .tech-icon {
   filter: grayscale(100%);
-  /* height: 50px; */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -355,7 +349,6 @@ header .cta-btn h4 {
   line-height: 1.6;
 }
 
-/* Base Individual Card Styles */
 .ser-card {
   background-color: #ffffff;
   border: 1px solid #f1f5f9;
@@ -368,7 +361,6 @@ header .cta-btn h4 {
     box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* Unified Hover Interaction Effects */
 .ser-card:hover {
   transform: translateY(-6px);
   box-shadow: 0 12px 24px rgba(15, 23, 42, 0.19);
@@ -423,7 +415,6 @@ header .cta-btn h4 {
   line-height: 1.6;
 }
 
-/* Service Cards Desktop Layout (3 Columns) */
 .work-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -432,14 +423,12 @@ header .cta-btn h4 {
   flex-wrap: wrap;
 }
 
-/* Span Header Elements Across All Columns */
 .work-grid h6,
 .work-grid > h2,
 .work-grid > p {
   grid-column: 1 / -1;
 }
 
-/* Individual Card Styling */
 .work-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -470,7 +459,6 @@ header .cta-btn h4 {
 }
 .contact-section {
   width: 100%;
-  /* max-width: 15000px; */
   background-color: #082269;
   padding: 20px 0;
 }
@@ -483,7 +471,6 @@ header .cta-btn h4 {
   /* margin-left: 20px; */
 }
 
-/* Form Container Card */
 .form-container {
   background-color: #ffffff;
   padding: 40px;
@@ -500,7 +487,6 @@ header .cta-btn h4 {
   margin-bottom: 24px;
 }
 
-/* Form Fields */
 .input-group {
   margin-bottom: 20px;
 }
@@ -530,17 +516,15 @@ header .cta-btn h4 {
   color: #b0b0b0;
 }
 
-/* Focus and active styles matching the custom message box */
 .input-group input:focus {
   border-color: #0b409c;
 }
 
 .input-group textarea {
   resize: none;
-  border: 2px solid #0b409c; /* Darker border matching the image sample */
+  border: 2px solid #0b409c;
 }
 
-/* Submit Button */
 .submit-btn {
   width: 100%;
   background-color: #0b409c;
@@ -558,7 +542,6 @@ header .cta-btn h4 {
   background-color: #08337e;
 }
 
-/* Illustration Styling */
 .illustration-container {
   display: flex;
   justify-content: center;
@@ -667,6 +650,7 @@ header .cta-btn h4 {
 
 .timeline{
     padding-left:50px;
+    margin-left: 10px;
 }
 
 .timeline::before{
@@ -696,7 +680,6 @@ header .cta-btn h4 {
 }
 
 }
-/* Main Content Grid Layout */
 .footer-container {
   max-width: 1200px;
   margin: 0 auto;
@@ -706,7 +689,6 @@ header .cta-btn h4 {
   gap: 40px;
 }
 
-/* Column Header Styles */
 .footer-col h3 {
   font-size: 16px;
   font-weight: 600;
@@ -714,7 +696,6 @@ header .cta-btn h4 {
   position: relative;
 }
 
-/* Column List & Link Items */
 .footer-col ul {
   list-style: none;
 }
@@ -734,11 +715,10 @@ header .cta-btn h4 {
   color: #ffffff;
 }
 
-/* Column 1 Specifics (Brand details) */
 .brand-col .logo {
   font-size: 24px;
   font-weight: 700;
-  color: #1c75ff; /* Primary light blue brand color */
+  color: #1c75ff; 
   display: flex;
   align-items: center;
   gap: 8px;
@@ -760,7 +740,6 @@ header .cta-btn h4 {
   max-width: 280px;
 }
 
-/* Social Media Circular Buttons */
 .social-links {
   display: flex;
   gap: 12px;
@@ -784,7 +763,6 @@ header .cta-btn h4 {
   background-color: #1c75ff;
 }
 
-/* Column 4 Specifics (Contact Info & Icons Alignment) */
 .contact-info li {
   display: flex;
   align-items: flex-start;
@@ -948,7 +926,6 @@ footer .logo img {
 
 @media (max-width: 768px) {
   header {
-    /* flex-direction: column; */
     gap: 15px;
     padding: 15px 20px;
   }
@@ -987,7 +964,6 @@ footer .logo img {
   .tech-grid{
     display:grid;
     grid-template-columns:repeat(2,1fr);
-    /* gap:20px; */
 }
   .ser-grid {
     display: grid;
@@ -1022,9 +998,6 @@ footer .logo img {
     box-sizing: border-box;
   }
 
-  /* .illustration-container {
-        display: none;
-    } */
 
   .footer-container {
     grid-template-columns: 1fr;
